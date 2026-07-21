@@ -1,0 +1,435 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation "Primary navigation" [ref=e4]:
+      - link "S M Rishad home" [ref=e5] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e6]: SR
+        - generic [ref=e7]: S M Rishad
+      - generic [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=e10] [cursor=pointer]:
+          - /url: "#about"
+        - link "Experience" [ref=e11] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Skills" [ref=e12] [cursor=pointer]:
+          - /url: "#skills"
+        - link "Work" [ref=e13] [cursor=pointer]:
+          - /url: "#work"
+        - link "Education" [ref=e14] [cursor=pointer]:
+          - /url: "#education"
+        - link "Contact" [ref=e15] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e16]:
+        - button "Switch to light theme" [ref=e17] [cursor=pointer]
+        - link "Hire Me" [ref=e20] [cursor=pointer]:
+          - /url: "#contact"
+  - main [ref=e21]:
+    - region [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: Senior Software Engineer in Dhaka
+          - heading "Building scalable digital products with clean engineering." [level=1] [ref=e27]
+          - paragraph [ref=e28]: I’m S M Rishad, a full-stack software engineer with 12.1+ years of experience designing, developing, and delivering reliable web platforms, business systems, and cloud-powered applications.
+          - generic [ref=e29]:
+            - link "Let’s Work Together" [ref=e30] [cursor=pointer]:
+              - /url: "#contact"
+            - link "Download CV" [ref=e33] [cursor=pointer]:
+              - /url: CV.pdf
+          - generic "Professional statistics" [ref=e36]:
+            - generic [ref=e37]:
+              - term [ref=e38]: 12.1+
+              - definition [ref=e39]: Years Experience
+            - generic [ref=e40]:
+              - term [ref=e41]: "6"
+              - definition [ref=e42]: Engineering Roles
+            - generic [ref=e43]:
+              - term [ref=e44]: 20+
+              - definition [ref=e45]: Tools & Platforms
+        - generic [ref=e47]:
+          - img "Portrait of S M Rishad" [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]: PHP
+            - generic [ref=e52]: Laravel Specialist
+          - generic [ref=e53]: Full-stack • Cloud • Architecture
+      - generic "Core technology stack" [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]: PHP
+          - generic [ref=e59]: Laravel
+          - generic [ref=e60]: JavaScript
+          - generic [ref=e61]: React
+          - generic [ref=e62]: Vue.js
+          - generic [ref=e63]: Flutter
+          - generic [ref=e64]: MySQL
+          - generic [ref=e65]: PostgreSQL
+          - generic [ref=e66]: Azure
+          - generic [ref=e67]: AWS
+          - generic [ref=e68]: Git
+          - generic [ref=e69]: WordPress
+          - generic [ref=e70]: PHP
+          - generic [ref=e71]: Laravel
+          - generic [ref=e72]: JavaScript
+          - generic [ref=e73]: React
+          - generic [ref=e74]: Vue.js
+          - generic [ref=e75]: Flutter
+          - generic [ref=e76]: MySQL
+          - generic [ref=e77]: PostgreSQL
+          - generic [ref=e78]: Azure
+          - generic [ref=e79]: AWS
+          - generic [ref=e80]: Git
+          - generic [ref=e81]: WordPress
+    - region [ref=e82]:
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - paragraph [ref=e85]: About Me
+          - heading "Engineering practical solutions for complex business needs." [level=2] [ref=e86]
+          - paragraph [ref=e87]: I combine full-stack development, database design, project leadership, and DevOps experience to turn requirements into maintainable software that people can rely on.
+        - generic [ref=e88]:
+          - article [ref=e89]:
+            - heading "Professional Profile" [level=3] [ref=e90]
+            - paragraph [ref=e91]: I am a motivated software engineer with a strong background in full-stack development and system architecture. My work spans Laravel and WordPress platforms, React and Vue applications, Flutter mobile development, payment workflows, ERP systems, and cloud deployments.
+            - paragraph [ref=e92]: I enjoy working closely with cross-functional teams, translating business goals into clear technical plans, and maintaining a high standard of quality from database design through delivery.
+            - paragraph [ref=e96]: Committed to scalable architecture, thoughtful collaboration, and continuously learning new technologies.
+          - generic [ref=e97]:
+            - article [ref=e98]:
+              - heading "Full-Stack Engineering" [level=3] [ref=e102]
+              - paragraph [ref=e103]: Robust applications using PHP, Laravel, JavaScript, React, Vue.js, Flutter, and modern front-end tooling.
+            - article [ref=e104]:
+              - heading "System Architecture" [level=3] [ref=e108]
+              - paragraph [ref=e109]: Database design, REST APIs, multi-tenant platforms, ERP workflows, and scalable application structures.
+            - article [ref=e110]:
+              - heading "Cloud & DevOps" [level=3] [ref=e114]
+              - paragraph [ref=e115]: Azure Web App Services, Azure DevOps CI/CD, AWS, DigitalOcean, Git workflows, and server management.
+            - article [ref=e116]:
+              - heading "Technical Leadership" [level=3] [ref=e120]
+              - paragraph [ref=e121]: Requirement analysis, project planning, mentoring, problem-solving, and cross-functional collaboration.
+    - region [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - paragraph [ref=e125]: Experience
+          - heading "12.1+ years across engineering, architecture, and leadership." [level=2] [ref=e126]
+          - paragraph [ref=e127]: "A career built on consistent delivery: from PHP internships to senior engineering and technical lead responsibilities."
+        - generic [ref=e128]:
+          - article [ref=e129]:
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133]:
+                  - paragraph [ref=e134]: Apr 2023 — Present
+                  - heading "Senior Software Engineer" [level=3] [ref=e135]
+                  - paragraph [ref=e136]: Equal & Co Consulting Ltd • Dhaka
+                - generic [ref=e137]: Current
+              - list [ref=e138]:
+                - listitem [ref=e139]: Develop and maintain web applications using Laravel and WordPress.
+                - listitem [ref=e140]: Implemented custom WordPress plugins integrated with the Finnish Business Register API.
+                - listitem [ref=e141]: Built a food-delivery payment system and restaurant management portal with secure payment processing.
+                - listitem [ref=e142]: Contributed to Clever water treatment plant maintenance software.
+                - listitem [ref=e143]: Managed Azure Web App Services deployments and Azure DevOps CI/CD pipelines.
+              - generic [ref=e144]:
+                - generic [ref=e145]: Laravel
+                - generic [ref=e146]: WordPress
+                - generic [ref=e147]: Azure
+                - generic [ref=e148]: DevOps
+                - generic [ref=e149]: React
+          - article [ref=e150]:
+            - generic [ref=e152]:
+              - generic [ref=e154]:
+                - paragraph [ref=e155]: Nov 2021 — Apr 2023
+                - heading "Senior Software Engineer" [level=3] [ref=e156]
+                - paragraph [ref=e157]: Leotech • Dhaka
+              - list [ref=e158]:
+                - listitem [ref=e159]: Designed and maintained databases and architecture for ERP and business systems.
+                - listitem [ref=e160]: Streamlined project planning, tracking, and collaboration workflows for multiple teams.
+                - listitem [ref=e161]: Worked with stakeholders to translate user needs into scalable, reliable product features.
+              - generic [ref=e162]:
+                - generic [ref=e163]: ERP Systems
+                - generic [ref=e164]: Database Design
+                - generic [ref=e165]: Project Planning
+                - generic [ref=e166]: Architecture
+          - article [ref=e167]:
+            - generic [ref=e169]:
+              - generic [ref=e171]:
+                - paragraph [ref=e172]: Sep 2020 — Oct 2021
+                - heading "Senior Software Engineer" [level=3] [ref=e173]
+                - paragraph [ref=e174]: Sylloo Innovation Ltd • Dhaka
+              - list [ref=e175]:
+                - listitem [ref=e176]: Provided technical leadership across end-to-end software development projects.
+                - listitem [ref=e177]: Delivered a Courier Management System, Live Trading platform, and multi-tenant e-commerce application.
+                - listitem [ref=e178]: Led requirement analysis and ensured solutions met business, quality, and compliance expectations.
+              - generic [ref=e179]:
+                - generic [ref=e180]: Technical Lead
+                - generic [ref=e181]: Requirement Analysis
+                - generic [ref=e182]: SaaS
+                - generic [ref=e183]: E-commerce
+          - article [ref=e184]:
+            - generic [ref=e186]:
+              - generic [ref=e188]:
+                - paragraph [ref=e189]: May 2017 — Apr 2020
+                - heading "Software Engineer" [level=3] [ref=e190]
+                - paragraph [ref=e191]: Software Galaxy Ltd
+              - list [ref=e192]:
+                - listitem [ref=e193]: Designed, developed, and maintained Point of Sale, Accounting Management, and Project Management systems.
+                - listitem [ref=e194]: Built applications with PHP, Laravel, JavaScript, jQuery, and MySQL.
+                - listitem [ref=e195]: Owned debugging, quality assurance, and cross-functional requirement gathering.
+              - generic [ref=e196]:
+                - generic [ref=e197]: PHP
+                - generic [ref=e198]: Laravel
+                - generic [ref=e199]: MySQL
+                - generic [ref=e200]: jQuery
+                - generic [ref=e201]: QA
+          - article [ref=e202]:
+            - generic [ref=e204]:
+              - generic [ref=e206]:
+                - paragraph [ref=e207]: Feb 2015 — Apr 2017
+                - heading "Junior Software Engineer" [level=3] [ref=e208]
+                - paragraph [ref=e209]: Samaj Unnayan Palli Sangstha (SDRS) • Dhaka
+              - list [ref=e210]:
+                - listitem [ref=e211]: Designed and maintained websites and web applications using PHP, MySQL, WordPress, Joomla, CodeIgniter, and Laravel.
+                - listitem [ref=e212]: Improved interfaces, optimized performance, and followed current web development practices.
+              - generic [ref=e213]:
+                - generic [ref=e214]: PHP OOP
+                - generic [ref=e215]: WordPress
+                - generic [ref=e216]: Joomla
+                - generic [ref=e217]: MySQL
+          - article [ref=e218]:
+            - generic [ref=e220]:
+              - generic [ref=e222]:
+                - paragraph [ref=e223]: Jun 2014 — Jan 2015
+                - heading "Software Development Intern" [level=3] [ref=e224]
+                - paragraph [ref=e225]: Samaj Unnayan Palli Sangstha (SDRS) • Dhaka
+              - list [ref=e226]:
+                - listitem [ref=e227]: Built foundational expertise in core PHP, MySQL, MVC frameworks, and website development.
+                - listitem [ref=e228]: Maintained WordPress and Joomla applications while expanding CMS knowledge.
+              - generic [ref=e229]:
+                - generic [ref=e230]: Core PHP
+                - generic [ref=e231]: MVC
+                - generic [ref=e232]: CMS
+                - generic [ref=e233]: MySQL
+    - region [ref=e234]:
+      - generic [ref=e235]:
+        - generic [ref=e236]:
+          - paragraph [ref=e237]: Skills
+          - heading "A practical toolkit for modern product delivery." [level=2] [ref=e238]
+          - paragraph [ref=e239]: Technologies and capabilities I use to design, build, deploy, and maintain software systems.
+        - generic [ref=e240]:
+          - tablist "Skill categories" [ref=e241]:
+            - tab "All" [selected] [ref=e242] [cursor=pointer]
+            - tab "Backend" [ref=e243] [cursor=pointer]
+            - tab "Frontend" [ref=e244] [cursor=pointer]
+            - tab "Mobile" [ref=e245] [cursor=pointer]
+            - tab "Data" [ref=e246] [cursor=pointer]
+            - tab "Cloud" [ref=e247] [cursor=pointer]
+            - tab "Leadership" [ref=e248] [cursor=pointer]
+          - generic [ref=e249]:
+            - generic [ref=e250]: PHP (OOP)
+            - generic [ref=e251]: Laravel
+            - generic [ref=e252]: CodeIgniter
+            - generic [ref=e253]: REST API Development
+            - generic [ref=e254]: WordPress
+            - generic [ref=e255]: JavaScript
+            - generic [ref=e256]: React
+            - generic [ref=e257]: Next.js
+            - generic [ref=e258]: Vue.js
+            - generic [ref=e259]: Redux
+            - generic [ref=e260]: jQuery
+            - generic [ref=e261]: HTML5
+            - generic [ref=e262]: CSS3
+            - generic [ref=e263]: Bootstrap
+            - generic [ref=e264]: Tailwind CSS
+            - generic [ref=e265]: Dart
+            - generic [ref=e266]: Flutter
+            - generic [ref=e267]: MySQL
+            - generic [ref=e268]: PostgreSQL
+            - generic [ref=e269]: NoSQL
+            - generic [ref=e270]: Oracle Database
+            - generic [ref=e271]: Azure
+            - generic [ref=e272]: Azure DevOps
+            - generic [ref=e273]: AWS
+            - generic [ref=e274]: DigitalOcean
+            - generic [ref=e275]: CI/CD
+            - generic [ref=e276]: Git
+            - generic [ref=e277]: Server Management
+            - generic [ref=e278]: System Architecture
+            - generic [ref=e279]: Database Design
+            - generic [ref=e280]: Project Planning
+            - generic [ref=e281]: Requirement Analysis
+            - generic [ref=e282]: Technical Leadership
+            - generic [ref=e283]: Problem Solving
+            - generic [ref=e284]: Communication
+    - region [ref=e285]:
+      - generic [ref=e286]:
+        - generic [ref=e287]:
+          - paragraph [ref=e288]: Selected Work
+          - heading "Systems built for operations, commerce, and automation." [level=2] [ref=e289]
+          - paragraph [ref=e290]: Representative projects from my professional experience across public data, payments, logistics, trading, and business management.
+        - generic [ref=e291]:
+          - article [ref=e292]:
+            - paragraph [ref=e296]: API Integration
+            - heading "Finnish Business Register" [level=3] [ref=e297]
+            - paragraph [ref=e298]: Custom WordPress plugins that automate company-data workflows through the Finnish Business Register API.
+            - generic [ref=e299]:
+              - generic [ref=e300]: WordPress
+              - generic [ref=e301]: REST API
+              - generic [ref=e302]: Automation
+          - article [ref=e303]:
+            - paragraph [ref=e307]: Payments & Operations
+            - heading "Food Delivery Platform" [level=3] [ref=e308]
+            - paragraph [ref=e309]: Secure payment processing and a restaurant management portal for day-to-day food-delivery operations.
+            - generic [ref=e310]:
+              - generic [ref=e311]: Laravel
+              - generic [ref=e312]: Payments
+              - generic [ref=e313]: Portal
+          - article [ref=e314]:
+            - paragraph [ref=e318]: Industrial Software
+            - heading "Clever Plant Maintenance" [level=3] [ref=e319]
+            - paragraph [ref=e320]: Maintenance software supporting water treatment plant workflows and operational reliability.
+            - generic [ref=e321]:
+              - generic [ref=e322]: Web App
+              - generic [ref=e323]: Azure
+              - generic [ref=e324]: Maintenance
+          - article [ref=e325]:
+            - paragraph [ref=e329]: Logistics
+            - heading "Courier Management System" [level=3] [ref=e330]
+            - paragraph [ref=e331]: End-to-end courier workflow software designed for tracking, coordination, and operational efficiency.
+            - generic [ref=e332]:
+              - generic [ref=e333]: Logistics
+              - generic [ref=e334]: Tracking
+              - generic [ref=e335]: Workflow
+          - article [ref=e336]:
+            - paragraph [ref=e340]: FinTech
+            - heading "Live Trading Platform" [level=3] [ref=e341]
+            - paragraph [ref=e342]: A trading-focused platform developed with careful attention to reliability, usability, and maintainability.
+            - generic [ref=e343]:
+              - generic [ref=e344]: Trading
+              - generic [ref=e345]: Platform
+              - generic [ref=e346]: Architecture
+          - article [ref=e347]:
+            - paragraph [ref=e351]: SaaS Commerce
+            - heading "Multi-tenant E-commerce" [level=3] [ref=e352]
+            - paragraph [ref=e353]: A subdomain-based commerce application supporting multiple storefronts from a shared platform.
+            - generic [ref=e354]:
+              - generic [ref=e355]: SaaS
+              - generic [ref=e356]: Multi-tenant
+              - generic [ref=e357]: E-commerce
+    - region [ref=e358]:
+      - generic [ref=e359]:
+        - generic [ref=e360]:
+          - paragraph [ref=e361]: Education & Training
+          - heading "Strong foundations in computer science and engineering." [level=2] [ref=e362]
+        - generic [ref=e363]:
+          - article [ref=e364]:
+            - generic [ref=e365]: "2017"
+            - heading "Bachelor of Science (BSc)" [level=3] [ref=e366]
+            - paragraph [ref=e367]: Computer Science & Engineering
+            - paragraph [ref=e368]: The University of Comilla
+            - generic [ref=e369]: CGPA 3.55 / 4.00
+          - article [ref=e370]:
+            - generic [ref=e371]: "2013"
+            - heading "Diploma in Engineering" [level=3] [ref=e372]
+            - paragraph [ref=e373]: Computer Engineering
+            - paragraph [ref=e374]: Northern Institute of Science & Technology
+            - generic [ref=e375]: CGPA 3.41 / 4.00
+          - article [ref=e376]:
+            - generic [ref=e377]: "2009"
+            - heading "Secondary School Certificate" [level=3] [ref=e378]
+            - paragraph [ref=e379]: Science
+            - paragraph [ref=e380]: Gaibandha Islamia High School
+            - generic [ref=e381]: GPA 3.81 / 5.00
+        - generic [ref=e382]:
+          - generic [ref=e383]:
+            - paragraph [ref=e384]: Professional Training
+            - heading "Continuous learning through focused certifications." [level=3] [ref=e385]
+          - generic [ref=e386]:
+            - article [ref=e387]:
+              - generic [ref=e388]: "2017"
+              - generic [ref=e389]:
+                - heading "CISCO CCNA" [level=4] [ref=e390]
+                - paragraph [ref=e391]: Daffodil International Professional Training Institute • 4 months
+            - article [ref=e392]:
+              - generic [ref=e393]: "2014"
+              - generic [ref=e394]:
+                - heading "PHP MySQL Professional Course" [level=4] [ref=e395]
+                - paragraph [ref=e396]: Udemy • 20 hours
+    - region [ref=e397]:
+      - generic [ref=e398]:
+        - generic [ref=e399]:
+          - paragraph [ref=e400]: Beyond Work
+          - heading "Technology for culture and community." [level=2] [ref=e401]
+          - paragraph [ref=e402]: I volunteer as a System Developer and Working Council member with Bangladesh Theater Archives, helping preserve and present Bangladeshi theater and cultural heritage through a digital archive platform.
+        - generic [ref=e403]:
+          - heading "Languages" [level=3] [ref=e404]
+          - generic [ref=e405]:
+            - generic [ref=e406]: Bangla
+            - generic "Bangla proficiency high" [ref=e407]
+          - generic [ref=e411]:
+            - generic [ref=e412]: English
+            - generic "English proficiency high" [ref=e413]
+    - region [ref=e417]:
+      - generic [ref=e419]:
+        - generic [ref=e420]:
+          - paragraph [ref=e421]: Contact
+          - heading "Have a project or opportunity in mind?" [level=2] [ref=e422]
+          - paragraph [ref=e423]: Send a message and I’ll get back to you. You can also reach me directly through email, phone, or social channels.
+          - generic [ref=e424]:
+            - link "Email rishad.black@gmail.com" [ref=e425] [cursor=pointer]:
+              - /url: mailto:rishad.black@gmail.com
+              - generic [ref=e429]:
+                - generic [ref=e430]: Email
+                - text: rishad.black@gmail.com
+            - link "Phone +880 1911-423670" [ref=e431] [cursor=pointer]:
+              - /url: tel:+8801911423670
+              - generic [ref=e435]:
+                - generic [ref=e436]: Phone
+                - text: +880 1911-423670
+            - generic [ref=e441]:
+              - generic [ref=e442]: Location
+              - text: Dhaka, Bangladesh
+          - generic "Social profiles" [ref=e443]:
+            - link "LinkedIn profile" [ref=e444] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/s-m-rishad
+            - link "GitHub profile" [ref=e447] [cursor=pointer]:
+              - /url: https://github.com/rishadblack
+            - link "Facebook profile" [ref=e450] [cursor=pointer]:
+              - /url: https://www.facebook.com/s.m.rishad
+        - generic [ref=e453]:
+          - generic [ref=e454]:
+            - heading "Send a message" [level=3] [ref=e455]
+            - paragraph [ref=e456]: This opens your email app with the message ready to send.
+          - generic [ref=e457]:
+            - generic [ref=e458]: Your name
+            - textbox "Your name" [ref=e459]:
+              - /placeholder: Enter your name
+          - generic [ref=e460]:
+            - generic [ref=e461]: Email address
+            - textbox "Email address" [ref=e462]:
+              - /placeholder: name@example.com
+          - generic [ref=e463]:
+            - generic [ref=e464]: Subject
+            - textbox "Subject" [ref=e465]:
+              - /placeholder: Project inquiry
+          - generic [ref=e466]:
+            - generic [ref=e467]: Message
+            - textbox "Message" [ref=e468]:
+              - /placeholder: Tell me about your project or opportunity
+          - button "Send Message" [ref=e469] [cursor=pointer]
+          - status [ref=e472]
+  - contentinfo [ref=e473]:
+    - generic [ref=e474]:
+      - generic [ref=e475]:
+        - link "S M Rishad home" [ref=e476] [cursor=pointer]:
+          - /url: "#home"
+          - generic [ref=e477]: SR
+          - generic [ref=e478]: S M Rishad
+        - paragraph [ref=e479]: Senior Software Engineer building reliable, scalable software products.
+      - generic "Footer navigation" [ref=e480]:
+        - link "About" [ref=e481] [cursor=pointer]:
+          - /url: "#about"
+        - link "Experience" [ref=e482] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Work" [ref=e483] [cursor=pointer]:
+          - /url: "#work"
+        - link "Contact" [ref=e484] [cursor=pointer]:
+          - /url: "#contact"
+      - paragraph [ref=e485]: © 2026 S M Rishad. All rights reserved.
+  - button "Back to top"
