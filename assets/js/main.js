@@ -203,7 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 message
             ].join('\n');
 
-            const mailto = `mailto:rishad.black@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            const mailto = `mailto:me@smrishad.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
             setStatus('Opening your email app…', 'success');
             window.location.href = mailto;
         });
