@@ -16,7 +16,7 @@
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
     <link rel="manifest" href="site.webmanifest">
     <link rel="preload" href="assets/img/profile.jpg" as="image">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=<?= @filemtime(__DIR__ . '/assets/css/style.css') ?: '1' ?>">
     <title>S M Rishad | Senior Software Engineer</title>
     <script>
         document.documentElement.classList.add('js');
@@ -806,7 +806,7 @@
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
     </button>
 
-    <script src="assets/js/main.js" defer></script>
-    <script src="assets/js/cv.js" defer></script>
+    <script src="assets/js/main.js?v=<?= @filemtime(__DIR__ . '/assets/js/main.js') ?: '1' ?>" defer></script>
+    <script src="assets/js/cv.js?v=<?= @filemtime(__DIR__ . '/assets/js/cv.js') ?: '1' ?>" defer></script>
 </body>
 </html>
